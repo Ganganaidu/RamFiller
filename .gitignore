@@ -24,7 +24,6 @@ google-services.json
 *.ipr
 
 # Android Studio
-*.apk
 *.ap_
 *.aab
 *.dex
